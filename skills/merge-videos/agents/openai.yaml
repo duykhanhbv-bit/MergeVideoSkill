@@ -1,0 +1,4 @@
+interface:
+  display_name: "Merge Videos"
+  short_description: "Merge videos with audio choice"
+  default_prompt: "Use $merge-videos to merge all video files in the current folder, ask whether to keep audio or remove audio, preserve filename order, and verify the result."
